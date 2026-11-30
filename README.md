@@ -20,8 +20,6 @@ Before any analysis, `scripts/redact.py` removes columns that look like names, e
 
 ## Install
 
-New to GitHub? You don't need a GitHub account or any coding to use this skill. Follow Option A.
-
 ### Option A: Claude app (desktop or claude.ai), no coding
 
 You need a Claude plan that includes Skills.
@@ -30,8 +28,6 @@ You need a Claude plan that includes Skills.
 
 1. In the file list at the top of this page, click `feedback-to-roadmap.zip`.
 2. Click the **Download** button (the down-arrow icon on the right).
-
-Don't use the green **Code** button's "Download ZIP". That zip has the wrong folder name and won't upload.
 
 **2. Upload it to Claude**
 
