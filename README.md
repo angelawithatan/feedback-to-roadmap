@@ -14,7 +14,9 @@ It also writes `insights.md` (numbers and themes) and `testimonials.md` (consent
 
 Most feedback reviews lump everything into "feature requests". In my experience running education programs, many complaints are really **education gaps**: the product can already do it, but customers don't know how. This skill separates the two, so Product doesn't build what already exists and Education knows exactly what to teach next.
 
+## Example
 <img width="2400" height="1350" alt="roadmap-memo" src="https://github.com/user-attachments/assets/9aae6023-003b-4481-96b0-38ba14d77ba9" />
+
 ## Privacy by default
 
 Before any analysis, `scripts/redact.py` removes columns that look like names, emails or phone numbers, masks personal details inside free text, and gives each respondent an anonymous ID. The skill only quotes people who consented, and quotes them anonymously.
